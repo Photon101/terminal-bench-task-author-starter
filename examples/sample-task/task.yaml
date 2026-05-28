@@ -1,0 +1,5 @@
+id: cli-log-level-summary
+difficulty: easy
+tags: [bash, python, cli, deterministic-output]
+expected_files: [summarize_levels.py]
+instruction: "Create summarize_levels.py. It must read a newline-delimited event log from the path passed as the first CLI argument. Each valid line is formatted as LEVEL|message. Print one line per level in alphabetical order using LEVEL=count. Ignore blank lines. If no file path is provided, print usage to stderr and exit with status 2."

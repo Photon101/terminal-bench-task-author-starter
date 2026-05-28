@@ -1,0 +1,14 @@
+{
+  "name": "terminal-bench-task-author-starter",
+  "version": "1.0.0",
+  "description": "Audit and package deterministic CLI benchmark task packets.",
+  "type": "module",
+  "scripts": {
+    "demo": "node tools/demo.mjs",
+    "test": "node --test"
+  },
+  "bin": {
+    "tb-task-audit": "src/terminal-bench-audit.mjs"
+  },
+  "license": "MIT"
+}
